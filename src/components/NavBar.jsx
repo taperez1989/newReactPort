@@ -9,8 +9,8 @@ const NavBar = () => {
             <div className='flex flex-shrink-0 items-center'>
                 <img src={logo} alt='' />
             </div>
-            <div className='m-8 flex items-center justify-center gap-4 text-2xl'>
-                <a
+            <div className='flex items-center gap-4 text-2xl'>
+                <a className="rounded p-2 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-400"
                     href="https://www.linkedin.com/in/ted-perez-a37b38440"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -18,7 +18,7 @@ const NavBar = () => {
                 >
                     <FaLinkedin />
                 </a>
-                <a
+                <a className="rounded p-2 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-400"
                     href="https://github.com/taperez1989"
                     target="_blank"
                     rel="noopener noreferrer"
