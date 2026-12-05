@@ -1,4 +1,4 @@
-import React from 'react'
+
 import { EXPERIENCES } from '../constants'
 
 function Experience() {
