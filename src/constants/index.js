@@ -51,7 +51,7 @@ export const PROJECTS = [
     description:
       "Whether you're at home or on the go, Fitness Finder finds the nearest gym to you! After giving you a list of the closest gym you can also search the muscle group you're targeting to find a list of workout ideas!",
       technologies: ["HTML", "CSS", "Javascript"],
-    github: "https://github.com/taperez1989/Super_secret_project.git"
+    github: "https://github.com/taperez1989/Super_secret_project"
   },
   {
     title: "Task Management App",
@@ -67,7 +67,7 @@ export const PROJECTS = [
     description:
       "A platform for buying and selling Funko pops while connecting with other funko pop enthusiast in order to create a social media type of community.",
     technologies: ["HTML", "CSS", "React", "Express", "mySQL", "MongoDB", "Tailwind", "node.js"],
-    github: "https://github.com/ImNeeeks/FunkoSwap.git" // Only GitHub link
+    github: "https://github.com/ImNeeeks/FunkoSwap" // Only GitHub link
   },
    {
     title: "Financial Tracker",
