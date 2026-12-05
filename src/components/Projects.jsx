@@ -52,7 +52,7 @@ function Projects() {
                                     rel="noopener noreferrer"
                                     whileHover={{ scale: 1.1 }}
                                     whileTap={{ scale: 0.95 }}
-                                    className='flex items-center px-4 py-2 bg-purple-700 text-white rounded hover:bg-purple-600 transition-colors'
+                                    className='flex items-center px-4 py-2 bg-purple-700 text-white rounded hover:bg-purple-600 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-400'
                                 >
                                     <FaGithub className='mr-2' /> {/* GitHub Icon */}
                                     View on GitHub
